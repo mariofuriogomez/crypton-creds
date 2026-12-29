@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+build/
+dist/
+*.spec
+*.ccdb
+.backups/
+*.egg-info/
+legacy/encryption.key
+legacy/key.key
+legacy/*.db
+legacy/*.txt
+legacy/inventario.db

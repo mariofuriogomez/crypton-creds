@@ -1,0 +1,1 @@
+"""Núcleo de Crypton Creds: criptografía, vault, generador y portapapeles."""

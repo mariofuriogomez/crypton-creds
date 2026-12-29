@@ -1,0 +1,1 @@
+"""Interfaz gráfica de Crypton Creds (Tkinter/ttk)."""

@@ -1,0 +1,9 @@
+# Configuración generada por la GUI de PyPackager.
+[project]
+name = "Crypton Creds"
+version = "1.0"
+author = "Mario Furió Gómez"
+entry_point = "main:main"
+
+[build]
+icon = "/home/mario/Documentos/Desarrollo/Prueba KeepassClone/images/favicon-96x96.png"
